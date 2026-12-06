@@ -1,0 +1,7 @@
+name: fus-als-rnaseq
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt

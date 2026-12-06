@@ -1,0 +1,277 @@
+{
+  "dataset": "GSE94888 (De Santis et al., Stem Cell Reports 2017)",
+  "samples": [
+    {
+      "gsm": "GSM2490554",
+      "title": "FUS_WT_1",
+      "genotype": "WT",
+      "experiment": "exp1"
+    },
+    {
+      "gsm": "GSM2490555",
+      "title": "FUS_WT_2",
+      "genotype": "WT",
+      "experiment": "exp2"
+    },
+    {
+      "gsm": "GSM2490556",
+      "title": "FUS_WT_3",
+      "genotype": "WT",
+      "experiment": "exp3"
+    },
+    {
+      "gsm": "GSM2490557",
+      "title": "FUS_P525L_1",
+      "genotype": "P525L",
+      "experiment": "exp1"
+    },
+    {
+      "gsm": "GSM2490558",
+      "title": "FUS_P525L_2",
+      "genotype": "P525L",
+      "experiment": "exp2"
+    },
+    {
+      "gsm": "GSM2490559",
+      "title": "FUS_P525L_3",
+      "genotype": "P525L",
+      "experiment": "exp3"
+    }
+  ],
+  "genes_in_ncbi_matrix": 39376,
+  "genes_after_filter_cpm1_in3": 15851,
+  "size_factor_check_max_abs_diff": 0.0,
+  "pca_var_explained_pc1_pc2": [
+    0.544,
+    0.234
+  ],
+  "deg_padj_lt_0.05_any_lfc": 236,
+  "deg_up": 65,
+  "deg_down": 35,
+  "deg_padj_lt_0.05_unpaired_design": 252,
+  "overlap_paired_unpaired": 204,
+  "genes_of_interest": {
+    "FUS": {
+      "baseMean": 1207.4977,
+      "log2FC_mle": -0.2134,
+      "log2FC_shrunk": -0.041,
+      "pvalue": 0.0737,
+      "padj": 1.0
+    },
+    "ELAVL4": {
+      "baseMean": 4296.4363,
+      "log2FC_mle": 0.7032,
+      "log2FC_shrunk": 0.666,
+      "pvalue": 0.0,
+      "padj": 0.0
+    },
+    "TP53": {
+      "baseMean": 85.3153,
+      "log2FC_mle": 0.3068,
+      "log2FC_shrunk": 0.0094,
+      "pvalue": 0.2833,
+      "padj": 1.0
+    },
+    "MNX1": {
+      "baseMean": 87.5314,
+      "log2FC_mle": 0.1951,
+      "log2FC_shrunk": 0.0059,
+      "pvalue": 0.4956,
+      "padj": 1.0
+    },
+    "ISL1": {
+      "baseMean": 2847.7542,
+      "log2FC_mle": 0.0282,
+      "log2FC_shrunk": 0.0054,
+      "pvalue": 0.7868,
+      "padj": 1.0
+    },
+    "CHAT": {
+      "baseMean": 561.6023,
+      "log2FC_mle": 0.3157,
+      "log2FC_shrunk": 0.0507,
+      "pvalue": 0.0257,
+      "padj": 0.6824
+    }
+  },
+  "hallmark_fdr_lt_0.05": [
+    {
+      "Term": "Epithelial Mesenchymal Transition",
+      "NES": -1.845,
+      "FDR q-val": 0.0242
+    }
+  ],
+  "gobp_fdr_lt_0.05_count": 6,
+  "gobp_top_up": [
+    "Cholesterol Biosynthetic Process (GO:0006695)",
+    "Sterol Biosynthetic Process (GO:0016126)",
+    "Secondary Alcohol Biosynthetic Process (GO:1902653)",
+    "Cholesterol Metabolic Process (GO:0008203)",
+    "Anterior/Posterior Pattern Specification (GO:0009952)"
+  ],
+  "gobp_top_down": [],
+  "ora_top": {
+    "MSigDB_Hallmark_2020|up": [
+      {
+        "Term": "Allograft Rejection",
+        "Adjusted P-value": 0.4920598235972525,
+        "Overlap": "1/84"
+      },
+      {
+        "Term": "Apical Junction",
+        "Adjusted P-value": 0.4920598235972525,
+        "Overlap": "1/136"
+      },
+      {
+        "Term": "Epithelial Mesenchymal Transition",
+        "Adjusted P-value": 0.4920598235972525,
+        "Overlap": "1/130"
+      },
+      {
+        "Term": "Glycolysis",
+        "Adjusted P-value": 0.4920598235972525,
+        "Overlap": "1/164"
+      },
+      {
+        "Term": "Hypoxia",
+        "Adjusted P-value": 0.4920598235972525,
+        "Overlap": "1/153"
+      }
+    ],
+    "MSigDB_Hallmark_2020|down": [
+      {
+        "Term": "Adipogenesis",
+        "Adjusted P-value": 0.31463627004666983,
+        "Overlap": "1/170"
+      },
+      {
+        "Term": "Angiogenesis",
+        "Adjusted P-value": 0.31463627004666983,
+        "Overlap": "1/20"
+      },
+      {
+        "Term": "Apical Junction",
+        "Adjusted P-value": 0.31463627004666983,
+        "Overlap": "1/136"
+      },
+      {
+        "Term": "Estrogen Response Early",
+        "Adjusted P-value": 0.31463627004666983,
+        "Overlap": "1/140"
+      },
+      {
+        "Term": "Estrogen Response Late",
+        "Adjusted P-value": 0.31463627004666983,
+        "Overlap": "1/128"
+      }
+    ],
+    "GO_Biological_Process_2023|up": [
+      {
+        "Term": "Calcium-Dependent Cell-Cell Adhesion Via Plasma Membrane Cell Adhesion Molecules (GO:0016339)",
+        "Adjusted P-value": 0.06532212263633456,
+        "Overlap": "3/28"
+      },
+      {
+        "Term": "Positive Regulation Of Protein Localization To Plasma Membrane (GO:1903078)",
+        "Adjusted P-value": 0.06765257946887691,
+        "Overlap": "3/40"
+      },
+      {
+        "Term": "Positive Regulation Of Protein Localization To Cell Periphery (GO:1904377)",
+        "Adjusted P-value": 0.06765257946887691,
+        "Overlap": "3/41"
+      },
+      {
+        "Term": "Cell-Cell Adhesion Via Plasma-Membrane Adhesion Molecules (GO:0098742)",
+        "Adjusted P-value": 0.06765257946887691,
+        "Overlap": "4/109"
+      },
+      {
+        "Term": "Synapse Organization (GO:0050808)",
+        "Adjusted P-value": 0.06765257946887691,
+        "Overlap": "4/108"
+      }
+    ],
+    "GO_Biological_Process_2023|down": [
+      {
+        "Term": "Acidic Amino Acid Transport (GO:0015800)",
+        "Adjusted P-value": 0.08745137857083048,
+        "Overlap": "1/6"
+      },
+      {
+        "Term": "Activation Of Adenylate Cyclase Activity (GO:0007190)",
+        "Adjusted P-value": 0.08745137857083048,
+        "Overlap": "1/7"
+      },
+      {
+        "Term": "Amylin Receptor Signaling Pathway (GO:0097647)",
+        "Adjusted P-value": 0.08745137857083048,
+        "Overlap": "1/2"
+      },
+      {
+        "Term": "Calcitonin Family Receptor Signaling Pathway (GO:0097646)",
+        "Adjusted P-value": 0.08745137857083048,
+        "Overlap": "1/3"
+      },
+      {
+        "Term": "Chemical Synaptic Transmission (GO:0007268)",
+        "Adjusted P-value": 0.08745137857083048,
+        "Overlap": "3/206"
+      }
+    ],
+    "KEGG_2021_Human|up": [
+      {
+        "Term": "Herpes simplex virus 1 infection",
+        "Adjusted P-value": 0.4799448468025287,
+        "Overlap": "6/403"
+      },
+      {
+        "Term": "Adherens junction",
+        "Adjusted P-value": 0.49816720606636583,
+        "Overlap": "1/59"
+      },
+      {
+        "Term": "Antigen processing and presentation",
+        "Adjusted P-value": 0.49816720606636583,
+        "Overlap": "1/39"
+      },
+      {
+        "Term": "Alcoholism",
+        "Adjusted P-value": 0.49816720606636583,
+        "Overlap": "1/142"
+      },
+      {
+        "Term": "Axon guidance",
+        "Adjusted P-value": 0.49816720606636583,
+        "Overlap": "2/160"
+      }
+    ],
+    "KEGG_2021_Human|down": [
+      {
+        "Term": "Apoptosis",
+        "Adjusted P-value": 0.28138497803027696,
+        "Overlap": "1/111"
+      },
+      {
+        "Term": "Cholesterol metabolism",
+        "Adjusted P-value": 0.28138497803027696,
+        "Overlap": "1/29"
+      },
+      {
+        "Term": "Glutamatergic synapse",
+        "Adjusted P-value": 0.28138497803027696,
+        "Overlap": "1/91"
+      },
+      {
+        "Term": "Gap junction",
+        "Adjusted P-value": 0.28138497803027696,
+        "Overlap": "1/69"
+      },
+      {
+        "Term": "Herpes simplex virus 1 infection",
+        "Adjusted P-value": 0.28138497803027696,
+        "Overlap": "2/403"
+      }
+    ]
+  }
+}
